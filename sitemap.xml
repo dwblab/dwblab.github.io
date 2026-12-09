@@ -2,81 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.dwblab.com/posts/</loc>
-    <lastmod>2024-03-20T15:27:43-04:00</lastmod>
-  </url><url>
     <loc>https://www.dwblab.com/</loc>
-    <lastmod>2024-03-20T15:27:43-04:00</lastmod>
+    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.dwblab.com/posts/escape-trap-perfect-productivity-tool/</loc>
     <lastmod>2024-03-20T15:27:43-04:00</lastmod>
   </url><url>
-    <loc>https://www.dwblab.com/tags/productivity/</loc>
-    <lastmod>2024-03-20T15:27:43-04:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/</loc>
-    <lastmod>2024-03-20T15:27:43-04:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/leadership/</loc>
-    <lastmod>2023-10-02T16:48:29-05:00</lastmod>
-  </url><url>
     <loc>https://www.dwblab.com/posts/navigating-social-media-ills-organizations/</loc>
     <lastmod>2023-10-02T16:48:29-05:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/organizational-culture/</loc>
-    <lastmod>2023-10-02T16:48:29-05:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/social-media/</loc>
-    <lastmod>2023-10-02T16:48:29-05:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/categories/</loc>
-    <lastmod>2023-08-09T17:25:51-04:00</lastmod>
   </url><url>
     <loc>https://www.dwblab.com/posts/real-time-lidar-data-visualization-holoviews-panel/</loc>
     <lastmod>2023-08-09T17:25:51-04:00</lastmod>
   </url><url>
-    <loc>https://www.dwblab.com/tags/sensors/</loc>
-    <lastmod>2023-08-09T17:25:51-04:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/categories/tinkering/</loc>
-    <lastmod>2023-08-09T17:25:51-04:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/categories/organization/</loc>
-    <lastmod>2023-06-16T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/remote-work/</loc>
-    <lastmod>2023-06-16T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.dwblab.com/posts/return-to-office-announcements-why-your-best-people-are-upset/</loc>
     <lastmod>2023-06-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.dwblab.com/blog/</loc>
-    <lastmod>2023-05-29T06:34:33-04:00</lastmod>
-    <changefreq>never</changefreq>
-    <priority>0</priority>
-  </url><url>
     <loc>https://www.dwblab.com/posts/interviewing-depths-for-all/</loc>
     <lastmod>2023-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/hiring/</loc>
-    <lastmod>2023-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/categories/leadership-and-management/</loc>
-    <lastmod>2023-05-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/tags/decision-making/</loc>
-    <lastmod>2023-05-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.dwblab.com/posts/evaluating-decision-quality-comprehensive-guide-for-engineering-leaders/</loc>
     <lastmod>2023-05-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.dwblab.com/posts/unlock-organizational-transformation-consent-decision-making/</loc>
     <lastmod>2023-05-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.dwblab.com/about/</loc>
-  </url><url>
-    <loc>https://www.dwblab.com/archives/</loc>
-  </url><url>
-    <loc>https://www.dwblab.com/contact/</loc>
   </url>
 </urlset>
